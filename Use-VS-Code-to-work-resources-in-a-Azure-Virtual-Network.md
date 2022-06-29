@@ -1,5 +1,3 @@
-# Use VS Code to work resources in a Azure Virtual Network
-
 I recently had to setup a [private Azure Kubernetes Service (AKS) cluster](https://docs.microsoft.com/en-us/azure/aks/private-clusters). One of the challenges when working with vnet-secured resources is, how to work with them effectively (e.g. to run `kubectl` commands). Some common options are:
 
 1. Use a VPN connection (e.g. point to site)
